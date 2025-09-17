@@ -1,0 +1,11 @@
+"use client"
+
+import { ProductType } from "@/type"
+
+const ProductCard = ({product}:{product:ProductType}) => {
+  return (
+    <div>ProductCard</div>
+  )
+}
+
+export default ProductCard
